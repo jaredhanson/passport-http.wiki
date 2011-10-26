@@ -21,7 +21,7 @@ A more exhaustive check will ensure that the package can be used by an applicati
     $ cd passport-http-test
     $ cp -R ../passport-http/examples/basic basic
     $ cd login
-    $ npm install ../../passport-basic
+    $ npm install ../../passport-http
     $ npm install
     $ node app.js
 
